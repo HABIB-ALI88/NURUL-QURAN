@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --emerald-deep: #064B35;
+    --emerald-dark: #023B2B;
+    --gold-royal: #D6AD50;
+    --gold-light: #E8D49A;
+    --ivory: #F8F5E9;
+  }
+
+  body {
+    font-family: 'Hind Siliguri', 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #F8F5E9;
+    color: #023B2B;
+    overflow-x: hidden;
+  }
+
+  .font-en {
+    font-family: 'Inter', 'Hind Siliguri', system-ui, sans-serif;
+  }
+
+  .font-arabic {
+    font-family: 'Amiri', serif;
+  }
+}
+
+/* Subtle Islamic Geometric Pattern Overlay */
+.islamic-pattern-bg {
+  background-color: #064B35;
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg stroke='%23D6AD50' stroke-width='0.75' stroke-opacity='0.14'%3E%3Cpath d='M30 0l8.787 21.213L60 30l-21.213 8.787L30 60l-8.787-21.213L0 30l21.213-8.787z'/%3E%3Ccircle cx='30' cy='30' r='9'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+.islamic-pattern-light {
+  background-color: #F8F5E9;
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg stroke='%23064B35' stroke-width='0.6' stroke-opacity='0.06'%3E%3Cpath d='M30 0l8.787 21.213L60 30l-21.213 8.787L30 60l-8.787-21.213L0 30l21.213-8.787z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
